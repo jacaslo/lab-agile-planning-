@@ -1,6 +1,6 @@
 ---
 name: User Stories
-about: This is for creating user stories
+about: This is for Creating User Stories
 title: ''
 labels: ''
 assignees: ''
