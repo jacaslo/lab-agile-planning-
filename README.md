@@ -1,2 +1,2 @@
-# lab-agile-planning-
-Lab Agile Planning 
+#  agile-final-project-
+ agile-final-project-
